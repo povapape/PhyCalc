@@ -1,0 +1,6 @@
+{
+  "name": "Інженерна Фізика",
+  "description": "Масштабний інженерний калькулятор з фізики з 12 розділами та динамічним визначенням шуканої величини.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

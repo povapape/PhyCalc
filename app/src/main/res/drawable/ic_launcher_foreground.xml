@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Orbital Path 1 (Vertical) -->
+    <path
+        android:pathData="M54,24c11,0 20,13.4 20,30s-9,30 -20,30s-20,-13.4 -20,-30s9,-30 20,-30z"
+        android:strokeColor="#00E676"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"/>
+    <!-- Orbital Path 2 (Angled 60 deg) -->
+    <path
+        android:pathData="M54,54m-25.98,-15l51.96,30"
+        android:strokeColor="#161B2E"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"/>
+    <path
+        android:pathData="M28,39c5.5,-9.5 17.3,-9.5 26,0s11.8,24.5 6.3,34s-17.3,9.5 -26,0s-11.8,-24.5 -6.3,-34z"
+        android:strokeColor="#00E676"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"/>
+    <!-- Orbital Path 3 (Angled -60 deg) -->
+    <path
+        android:pathData="M28,69c-5.5,-9.5 3.7,-21.5 12.4,-26.5s21.7,-1.5 27.2,8s-3.7,21.5 -12.4,26.5s-21.7,1.5 -27.2,-8z"
+        android:strokeColor="#00E676"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"/>
+    <!-- Center Nucleus / Energy node -->
+    <path
+        android:pathData="M54,54m-6,0a6,6 0 1,1 12,0a6,6 0 1,1 -12,0"
+        android:fillColor="#00E676"/>
+    <!-- Small sub-nodes/electrons -->
+    <path
+        android:pathData="M54,24m-2.5,0a2.5,2.5 0 1,1 5,0a2.5,2.5 0 1,1 -5,0"
+        android:fillColor="#00B0FF"/>
+    <path
+        android:pathData="M33,31m-2.5,0a2.5,2.5 0 1,1 5,0a2.5,2.5 0 1,1 -5,0"
+        android:fillColor="#00B0FF"/>
+    <path
+        android:pathData="M75,77m-2.5,0a2.5,2.5 0 1,1 5,0a2.5,2.5 0 1,1 -5,0"
+        android:fillColor="#00B0FF"/>
+</vector>
